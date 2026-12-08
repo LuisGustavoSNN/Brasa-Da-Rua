@@ -1,0 +1,374 @@
+@import url("./global.css");
+
+body{
+    background-color: var(--color-BrasaMist);
+    color: var(--color-dark);
+    font-family: var(--font-body);
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 5%;
+    background-color: var(--color-BrasaMist);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.logo{
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    color: var(--color-dark);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+}
+
+.logo small{
+    color: var(--color-primary);
+    font-family: var(--font-body);
+    font-size: var(--font-size-logo);
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+li a{
+    text-decoration: none;
+    color: var(--color-dark);
+    font-size: var(--font-size-button);
+    font-family: var(--font-body);
+}
+
+.btn-primary,
+.btn-outline{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    text-decoration: none;
+}
+
+.btn-primary{
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    border: 1px solid var(--color-primary);
+}
+
+.btn-outline{
+    color: var(--color-light);
+    border: 1px solid var(--color-light);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 70px 5%;
+    background-color: var(--color-dark);
+    color: var(--color-light);
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 45%;
+}
+
+.category{
+    color: var(--color-BrasaGold);
+    font-size: var(--font-size-small);
+    font-family: var(--font-body);
+}
+
+.main-content h1{
+    color: var(--color-light);
+    font-size: var(--font-size-h1);
+    font-family: var(--font-title);
+    font-weight: 400;
+    line-height: 64px;
+}
+
+.main-content p{
+    color: var(--color-BrasaText);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+}
+
+.main-content .category{
+    color: var(--color-BrasaGold);
+}
+
+.main-content nav{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.small-text{
+    color: var(--color-BrasaCaption);
+    font-size: var(--font-size-caption);
+    font-family: var(--font-body);
+}
+
+.main-image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 40%;
+}
+
+.main-image img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+.main-image p{
+    color: var(--color-light);
+    font-size: var(--font-size-button);
+    font-family: var(--font-body);
+}
+
+.section-statistics{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 5%;
+    background-color: var(--color-BrasaBerry);
+    color: var(--color-light);
+}
+
+.section-statistics div{
+    text-align: center;
+}
+
+.section-statistics h2{
+    color: var(--color-BrasaYellow);
+    font-size: var(--font-size-statistics);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-statistics p{
+    color: var(--color-BrasaGray);
+    font-size: var(--font-size-caption);
+    font-family: var(--font-body);
+}
+
+.section-records{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 75px 5%;
+    text-align: center;
+}
+
+.section-records .category{
+    color: var(--color-primary);
+}
+
+.section-records h2,
+.section-plan h2{
+    color: var(--color-dark);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-records p{
+    color: var(--color-BrasaMuted);
+    font-size: var(--font-size-button);
+    font-family: var(--font-body);
+}
+
+.records-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.records-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 23%;
+    padding: 14px;
+    border: 1px solid var(--color-BrasaBorder);
+    border-radius: 8px;
+    background-color: var(--color-BrasaLight);
+    text-align: center;
+}
+
+.records-card img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+.records-card h3{
+    color: var(--color-dark);
+    font-size: var(--font-size-h6);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.records-card p{
+    color: var(--color-BrasaMuted);
+    font-size: var(--font-size-caption);
+    font-family: var(--font-body);
+}
+
+.records-card div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.records-card .price{
+    color: var(--color-primary);
+    font-size: var(--font-size-button);
+    font-weight: 700;
+}
+
+.records-card button{
+    padding: 9px 12px;
+    font-size: var(--font-size-caption);
+}
+
+.section-highlights{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 5%;
+    background-color: var(--color-BrasaDusk);
+    color: var(--color-light);
+}
+
+.highlights-image{
+    width: 40%;
+    border-radius: 6px;
+}
+
+.highlights-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 45%;
+}
+
+.highlights-content h2{
+    color: var(--color-light);
+    font-size: var(--font-size-h3);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.highlights-content p{
+    color: var(--color-BrasaText);
+    font-size: var(--font-size-description);
+    font-family: var(--font-body);
+}
+
+.highlights-content .category{
+    color: var(--color-BrasaGold);
+}
+
+.highlights-content nav{
+    display: flex;
+    gap: 10px;
+}
+
+.section-plan{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 75px 5%;
+    text-align: center;
+}
+
+.section-plan p{
+    color: var(--color-BrasaMuted);
+    font-size: var(--font-size-button);
+    font-family: var(--font-body);
+}
+
+.container-cards-plan{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.card-plan{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 30%;
+    padding: 20px;
+    border: 1px solid var(--color-BrasaLine);
+    border-radius: 8px;
+    background-color: var(--color-BrasaLight);
+    text-align: left;
+}
+
+.card-plan h3{
+    color: var(--color-dark);
+    font-size: var(--font-size-h5);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.container-cards-plan img{
+    width: 100%;
+}
+
+.container-cards-plan p{
+    color: var(--color-BrasaMuted);
+    font-size: var(--font-size-small);
+    font-family: var(--font-body);
+}
+
+.container-cards-plan a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: var(--font-size-small);
+    font-family: var(--font-body);
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 5%;
+    background-color: var(--color-BrasaDusk);
+    color: var(--color-BrasaFooter);
+    font-size: var(--font-size-small);
+    font-family: var(--font-body);
+}
+
+footer .logo{
+    color: var(--color-light);
+}

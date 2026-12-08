@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primary: #e85b28;
+    --color-dark: #24201c;
+    --color-light: #FFFFFF;
+    --color-BrasaMist: #f7f0e1;
+    --color-BrasaLight: #fffaf1;
+    --color-BrasaMuted: #70685e;
+    --color-BrasaGold: #d69e36;
+    --color-BrasaText: #d3c9bd;
+    --color-BrasaCaption: #c5b8a5;
+    --color-BrasaBerry: #292521;
+    --color-BrasaYellow: #edc46e;
+    --color-BrasaGray: #bbb0a5;
+    --color-BrasaBorder: #e9dfd0;
+    --color-BrasaDusk: #282522;
+    --color-BrasaLine: #e5d9c8;
+    --color-BrasaFooter: #eee5d9;
+
+    --font-size-h1: 58px;
+    --font-size-h2: 38px;
+    --font-size-h3: 44px;
+    --font-size-h4: 24px;
+    --font-size-h5: 22px;
+    --font-size-h6: 20px;
+    --font-size-body: 16px;
+    --font-size-button: 14px;
+    --font-size-caption: 12px;
+    --font-size-small: 13px;
+    --font-size-logo: 9px;
+    --font-size-statistics: 17px;
+    --font-size-description: 15px;
+
+    --font-title: "Bebas Neue", sans-serif;
+    --font-body: "Inter", sans-serif;
+}
